@@ -1,3 +1,10 @@
+### Version 3 (2016-04-06)
+* Updated branding with new image
+* Support Visual Studio "15.0" preview
+* Telemetry improvements
+* Split General option page into multiple pages
+* Reorganized and cleaned up code. 
+
 ### Version 2.9
 * Add support for R Tools for Visual Studio
 
