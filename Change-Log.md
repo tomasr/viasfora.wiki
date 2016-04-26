@@ -1,3 +1,9 @@
+### Version 3.1 (2016-04-26)
+* Add option to colorize XML namespace prefixes in closing tags in a separate color
+* Highlighting of format specifiers in C# and F#
+* Bug fixes related to handling C# 6.0 string interpolation
+* Bug fixes related to rainbow highlight and column/row hilighting.
+
 ### Version 3 (2016-04-06)
 * Updated branding with new image
 * Support Visual Studio "15.0" preview
