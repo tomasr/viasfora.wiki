@@ -1,3 +1,8 @@
+### Version 3.2 (2016-06-08)
+* Fixes to C# 6.0 string interpolation handling
+* Fix performance issue in the output window
+* Colors used by Viasfora can now be edited from the options dialog pages
+
 ### Version 3.1 (2016-04-26)
 * Add option to colorize XML namespace prefixes in closing tags in a separate color
 * Highlighting of format specifiers in C# and F#
