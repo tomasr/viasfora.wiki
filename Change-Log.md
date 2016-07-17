@@ -1,3 +1,7 @@
+### Version 3.3 (2016-07-16)
+* Add option to highlight each brace kind separately (per-brace rainbow)
+* Add support for U-SQL language
+
 ### Version 3.2 (2016-06-08)
 * Fixes to C# 6.0 string interpolation handling
 * Fix performance issue in the output window
