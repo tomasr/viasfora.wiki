@@ -1,3 +1,8 @@
+### Version 3.4 (2016-11-16)
+* Add support for custom configuration location
+* Add support for VS "15".
+* Fix various bugs
+
 ### Version 3.3 (2016-07-16)
 * Add option to highlight each brace kind separately (per-brace rainbow)
 * Add support for U-SQL language
