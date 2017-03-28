@@ -15,6 +15,8 @@ Viasfora supports plain-text based auto-completion. Works in plain-text document
 
 Version 1.9 includes additional settings for this feature, as well as support for using Ctrl+K, Ctrl+T to trigger completion. There are also multiple options that control how, and when this feature can be used.
 
+__Note__: This feature is removed in v3.5.
+
 # Other Features
 * __Auto-expand collapsible regions__ when opening a file, or disable outlining completely.
 * __Bold as Italics:__ Render any classification item configured to use bold fonts using italics instead.
