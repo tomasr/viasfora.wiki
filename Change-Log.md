@@ -1,3 +1,10 @@
+### Version 3.5 (2017-04-23)
+* Removed Current Line Highlight feature (not needed since available in VS2012+ natively)
+* Removed Plain Text Completion feature (not widely used)
+* Added option to support disabling highlight of rainbow braces while keeping `Ctrl` key highlight of current scope
+* Added support for HLSL Tools for Visual Studio, Stream Analytics Tools for Visual Studio and improved support for existing languages
+* Various bug fixes and minor improvements
+
 ### Version 3.4 (2016-11-16)
 * Add support for custom configuration location
 * Add support for VS "15".
