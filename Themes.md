@@ -1,4 +1,7 @@
-Themes allow you to easily change the colors used by all features in Viasfora. A theme is just a text file in JSON format, containing a set of entries like this:
+With version 3.6, Viasfora supports themes, which allow you to easily change the colors used by all features in Viasfora.
+Themes can be exported/imported from Tools -> Options -> Viasfora -> Import/Export. 
+
+A theme is just a text file in JSON format, containing a set of entries like this:
 ```json
 {
     "<option_name>": {
