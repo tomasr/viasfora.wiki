@@ -1,3 +1,10 @@
+### Version 3.6 (2017-08-06)
+* Added back current line highlight feature
+* Added options to export/import settings
+* Added option to export current color settings as a theme to a JSON file, and import a theme file.
+* Support for JavaScript template literals
+* Bug fixes
+
 ### Version 3.5 (2017-04-23)
 * Removed Current Line Highlight feature (not needed since available in VS2012+ natively)
 * Removed Plain Text Completion feature (not widely used)
