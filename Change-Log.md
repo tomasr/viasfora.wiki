@@ -1,3 +1,7 @@
+### Version 3.7 (2017-12-13)
+* Adding new options to control flow-control / visibility / query keyword highlighting
+* Bug fixes
+
 ### Version 3.6 (2017-08-06)
 * Added back current line highlight feature
 * Added options to export/import settings
