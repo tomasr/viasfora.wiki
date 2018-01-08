@@ -1,3 +1,6 @@
+### Version 3.8 (2018-01-07)
+* [Release notes](https://github.com/tomasr/viasfora/releases/tag/v3.8)
+
 ### Version 3.7 (2017-12-13)
 * Adding new options to control flow-control / visibility / query keyword highlighting
 * Bug fixes
