@@ -1,3 +1,6 @@
+### Version 4.0 (2018-05-23)
+* [Release notes](https://github.com/tomasr/viasfora/releases/tag/v4.0)
+
 ### Version 3.9 (2018-03-18)
 * [Release notes](https://github.com/tomasr/viasfora/releases/tag/v3.9)
 
