@@ -1,3 +1,6 @@
+### Version 4.2 (2018-12-08)
+* [Release notes](https://github.com/tomasr/viasfora/releases/tag/v4.2)
+
 ### Version 4.1 (2018-06-08)
 * [Release notes](https://github.com/tomasr/viasfora/releases/tag/v4.1)
 
